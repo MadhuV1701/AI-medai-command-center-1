@@ -41,32 +41,4 @@ VITE_AZURE_OPENAI_DEPLOYMENT=gpt-4
 VITE_AZURE_OPENAI_API_VERSION=2024-02-01
 ```
 
-#### Backend `.env` (`backend/.env`):
-```env
-DATABASE_URL=mysql+pymysql://root:password@localhost:3306/medai_db
-SECRET_KEY=medai_secret_key_super_secure_12345
-CORS_ORIGINS=["http://localhost:5173", "http://localhost:3000", "http://127.0.0.1:5173"]
-```
 
----
-
-### 2. Start FastAPI Backend (Python)
-
-```bash
-cd backend
-python -m pip install -r requirements.txt
-python -m uvicorn app.main:app --reload --port 8000
-```
-> Note: If Windows blocks `pip.exe`, use `python -m pip` as shown above.
-
----
-
-### 3. Start React Frontend
-
-```bash
-npm install
-npm run dev
-```
-
-Open `http://localhost:5173` in your browser.
-# AI-medai-command-center
